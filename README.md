@@ -2,6 +2,20 @@
 
 **PaleoLens** is an interactive paleography and degraded-script analysis workbench. It takes photos or scans of ancient, worn, or damaged writing—such as **palm-leaf manuscripts** (Grantha, Old Kannada, Tigalari), **stone/copper inscriptions**, **clay tablets**, or **seals**—and helps researchers segment glyphs, group recurring signs, uncover structural patterns, and test ranked reading hypotheses.
 
+## Screenshots
+
+### 1. Manuscript & Segmentation (Sign Highlighting)
+![PaleoLens Manuscript & Segmentation](Screenshot%202026-12-10%20234723.png)
+
+### 2. Sign Inventory & Inspector
+![PaleoLens Sign Inventory & Inspector](Screenshot%202026-12-10%20234737.png)
+
+### 3. Pattern Analysis & Sequence LM
+![PaleoLens Pattern Analysis & Sequence LM](Screenshot%202026-12-10%20234753.png)
+
+### 4. Indic Palm-Leaf Binarization & Line Segmentation
+![Indic Palm-Leaf Segmentation and Mask](Screenshot%202026-12-10%20232022.png)
+
 ## What It Does
 
 1. **Preprocess & Deskew** (`glyphdecode/segment.py`)
