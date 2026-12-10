@@ -1,0 +1,9 @@
+numpy
+scipy
+scikit-learn
+scikit-image
+opencv-python-headless
+matplotlib
+pillow
+torch
+streamlit
